@@ -1,19 +1,3 @@
-{"job_id": "4c121de74c5a457a", "title": "Senior Software Engineer, Full Stack", "company": "Plaid", "source": "ashby", "first_seen": "2026-09-01T17:21:01.626170+00:00"}
-{"job_id": "98e00589597a9af8", "title": "AI Engineer - FDE (Forward Deployed Engineer)", "company": "Databricks", "source": "greenhouse", "first_seen": "2026-09-01T17:21:01.626170+00:00"}
-{"job_id": "698c2d11429df3b4", "title": "AI Engineer - FDE (Forward Deployed Engineer)", "company": "Databricks", "source": "greenhouse", "first_seen": "2026-09-01T17:21:01.626170+00:00"}
-{"job_id": "dca5d076fd586481", "title": "AI Engineer - FDE (Forward Deployed Engineer)", "company": "Databricks", "source": "greenhouse", "first_seen": "2026-09-01T17:21:01.626170+00:00"}
-{"job_id": "f3ffde64a6cba14e", "title": "AI Engineer - FDE (Forward Deployed Engineer)", "company": "Databricks", "source": "greenhouse", "first_seen": "2026-09-01T17:21:01.626170+00:00"}
-{"job_id": "993038e6d459795e", "title": "AI Engineer - FDE (Forward Deployed Engineer)", "company": "Databricks", "source": "greenhouse", "first_seen": "2026-09-01T17:21:01.626170+00:00"}
-{"job_id": "62d6fe7d30a59955", "title": "AI Engineer - FDE (Forward Deployed Engineer)", "company": "Databricks", "source": "greenhouse", "first_seen": "2026-09-01T17:21:01.626170+00:00"}
-{"job_id": "65124fe01808bbcc", "title": "AI Engineer - FDE (Forward Deployed Engineer)", "company": "Databricks", "source": "greenhouse", "first_seen": "2026-09-01T17:21:01.626170+00:00"}
-{"job_id": "f7b0325645f5b7be", "title": "AI Engineer - FDE (Forward Deployed Engineer)", "company": "Databricks", "source": "greenhouse", "first_seen": "2026-09-01T17:21:01.626170+00:00"}
-{"job_id": "087547b619d6faa7", "title": "AI Engineer - FDE (Forward Deployed Engineer)", "company": "Databricks", "source": "greenhouse", "first_seen": "2026-09-01T17:21:01.626170+00:00"}
-{"job_id": "155c7d89572b01aa", "title": "Senior Fullstack Software Engineer, Expansion", "company": "Vanta", "source": "ashby", "first_seen": "2026-09-01T17:21:01.626170+00:00"}
-{"job_id": "090caf7bed200b53", "title": "Customer Engineer, Digital Native Business, Indonesia ", "company": "Cloudflare", "source": "greenhouse", "first_seen": "2026-09-01T17:21:01.626170+00:00"}
-{"job_id": "1bc5108ba68ba16e", "title": "Enterprise Customer Engineer, Singapore", "company": "Cloudflare", "source": "greenhouse", "first_seen": "2026-09-01T17:21:01.626170+00:00"}
-{"job_id": "bf25a8c489929944", "title": "Customer Engineer, Digital Native Bsuiness, Singapore", "company": "Cloudflare", "source": "greenhouse", "first_seen": "2026-09-01T17:21:01.626170+00:00"}
-{"job_id": "410baff91727c66f", "title": "Application Security Engineer", "company": "Vannevar", "source": "greenhouse", "first_seen": "2026-09-01T17:21:01.626170+00:00"}
-{"job_id": "cf3bd57ff71cfdf3", "title": "Software Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-09-01T17:21:01.626170+00:00"}
 {"job_id": "59b87447138a3d1c", "title": "Senior Software Engineer - Mobile", "company": "Cisco", "source": "workday", "first_seen": "2026-09-02T17:11:50.423463+00:00"}
 {"job_id": "c50c596048581630", "title": " Senior Embedded Software Test Engineer", "company": "Two Six Technologies", "source": "greenhouse", "first_seen": "2026-09-02T17:11:50.423463+00:00"}
 {"job_id": "d43dc9594ec0b000", "title": "NASA Space Vehicle Guidance, Navigation, and Control (GNC) Modeling and Simulation Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-09-02T17:11:50.423463+00:00"}
@@ -694,3 +678,7 @@
 {"job_id": "7ec4be82c702358a", "title": "DevOps and Automation Platform Engineer", "company": "Leidos", "source": "indeed", "first_seen": "2026-11-25T22:36:04.482082+00:00"}
 {"job_id": "8c38b5969e610140", "title": "Mission Operations Engineer (Product)", "company": "Saronic", "source": "ashby", "first_seen": "2026-11-26T22:24:15.086351+00:00"}
 {"job_id": "d1e609459c1636fe", "title": "Sr. Cloud Platform Engineer", "company": "Leidos", "source": "indeed", "first_seen": "2026-11-26T22:24:15.086351+00:00"}
+{"job_id": "76d64bc6e5610faa", "title": "Forward Deployed Engineer ", "company": "Honeycomb.io", "source": "greenhouse", "first_seen": "2026-12-01T03:56:55.210333+00:00"}
+{"job_id": "42c516c2c143db8e", "title": "Executive Assistant, Engineering", "company": "Fastly", "source": "greenhouse", "first_seen": "2026-12-01T03:56:55.210333+00:00"}
+{"job_id": "767504e2ffafe4c0", "title": "Autonomy Software Engineer", "company": "Skydio", "source": "ashby", "first_seen": "2026-12-01T03:56:55.210333+00:00"}
+{"job_id": "3fb11dd434774a29", "title": "Software Engineer 3 (26-452)", "company": "Northrop Grumman", "source": "workday", "first_seen": "2026-12-01T03:56:55.210333+00:00"}
