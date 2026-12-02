@@ -1,12 +1,3 @@
-{"job_id": "59b87447138a3d1c", "title": "Senior Software Engineer - Mobile", "company": "Cisco", "source": "workday", "first_seen": "2026-09-02T17:11:50.423463+00:00"}
-{"job_id": "c50c596048581630", "title": " Senior Embedded Software Test Engineer", "company": "Two Six Technologies", "source": "greenhouse", "first_seen": "2026-09-02T17:11:50.423463+00:00"}
-{"job_id": "d43dc9594ec0b000", "title": "NASA Space Vehicle Guidance, Navigation, and Control (GNC) Modeling and Simulation Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-09-02T17:11:50.423463+00:00"}
-{"job_id": "fb85473b152824f1", "title": "Cyber Software Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-09-02T17:11:50.423463+00:00"}
-{"job_id": "05d7740afca39ff4", "title": "Senior Software Engineer- Test", "company": "Epirus", "source": "greenhouse", "first_seen": "2026-09-02T17:11:50.423463+00:00"}
-{"job_id": "6a71a01f9bcef418", "title": "Aeronautical Engineer - Test & Evaluation 3/4", "company": "Northrop Grumman", "source": "workday", "first_seen": "2026-09-02T17:11:50.423463+00:00"}
-{"job_id": "af64ad5d3bfe350f", "title": "Solid Rocket Motor Thermal Analyst Engineer - level 3/4", "company": "Northrop Grumman", "source": "workday", "first_seen": "2026-09-02T17:11:50.423463+00:00"}
-{"job_id": "91de47c16446e790", "title": "Site Reliability Engineer I", "company": "PagerDuty", "source": "greenhouse", "first_seen": "2026-09-02T17:11:50.423463+00:00"}
-{"job_id": "9a25fd03988211fd", "title": "Sr QA Engineer", "company": "F5", "source": "workday", "first_seen": "2026-09-02T17:11:50.423463+00:00"}
 {"job_id": "ac12caa9155d3ae5", "title": "Senior Frontend Engineer", "company": "Cisco", "source": "workday", "first_seen": "2026-09-03T17:04:33.367282+00:00"}
 {"job_id": "ee989a49a70c403f", "title": "Senior Data Engineer - Data Engineering", "company": "Plaid", "source": "ashby", "first_seen": "2026-09-03T17:04:33.367282+00:00"}
 {"job_id": "0ffc2ddab82c177b", "title": "Data Engineer/Software Integrator", "company": "CACI", "source": "workday", "first_seen": "2026-09-03T17:04:33.367282+00:00"}
@@ -682,3 +673,14 @@
 {"job_id": "42c516c2c143db8e", "title": "Executive Assistant, Engineering", "company": "Fastly", "source": "greenhouse", "first_seen": "2026-12-01T03:56:55.210333+00:00"}
 {"job_id": "767504e2ffafe4c0", "title": "Autonomy Software Engineer", "company": "Skydio", "source": "ashby", "first_seen": "2026-12-01T03:56:55.210333+00:00"}
 {"job_id": "3fb11dd434774a29", "title": "Software Engineer 3 (26-452)", "company": "Northrop Grumman", "source": "workday", "first_seen": "2026-12-01T03:56:55.210333+00:00"}
+{"job_id": "550889b93fddce6f", "title": "Community Engineer, AI & Developer Experience", "company": "Cloudflare", "source": "greenhouse", "first_seen": "2026-12-02T11:51:24.474598+00:00"}
+{"job_id": "ff0e5e1c3ee9f9d4", "title": "Machine Learning Engineer 4", "company": "Twilio", "source": "greenhouse", "first_seen": "2026-12-02T11:51:24.474598+00:00"}
+{"job_id": "064050baf4a83ccb", "title": "Customer Success Engineer, West", "company": "Cribl", "source": "greenhouse", "first_seen": "2026-12-02T11:51:24.474598+00:00"}
+{"job_id": "8cdc1f00e9fdbb9a", "title": "Senior Security Engineer - Vulnerability Management", "company": "Fastly", "source": "greenhouse", "first_seen": "2026-12-02T11:51:24.474598+00:00"}
+{"job_id": "c11aa4e65bdd3915", "title": "Enterprise Test & Evaluation Engineer", "company": "SAIC", "source": "indeed", "first_seen": "2026-12-02T11:51:24.474598+00:00"}
+{"job_id": "9b33202e87b9f816", "title": "Platform DevOps Engineer", "company": "Booz Allen Hamilton", "source": "indeed", "first_seen": "2026-12-02T11:51:24.474598+00:00"}
+{"job_id": "bb3d0c75737dd5bd", "title": "Senior Software Engineer", "company": "SAIC", "source": "indeed", "first_seen": "2026-12-02T11:51:24.474598+00:00"}
+{"job_id": "e318e4e4ba7b30c7", "title": "Senior Tanium Platform Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-12-02T11:51:24.474598+00:00"}
+{"job_id": "d900ce60e3350089", "title": "Senior Cyber Security Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-12-02T11:51:24.474598+00:00"}
+{"job_id": "8c5d797ab4a9cd86", "title": "Platform Engineer", "company": "Booz Allen Hamilton", "source": "workday", "first_seen": "2026-12-02T11:51:24.474598+00:00"}
+{"job_id": "fc24e16ad62f7fe2", "title": "Signature Management & Survivability Engineer 3/4 - 126247", "company": "Northrop Grumman", "source": "workday", "first_seen": "2026-12-02T11:51:24.474598+00:00"}
