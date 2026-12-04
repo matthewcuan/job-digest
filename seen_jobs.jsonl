@@ -1,21 +1,3 @@
-{"job_id": "bebbe67256be9013", "title": "Full Stack Engineer, Observability", "company": "LaunchDarkly", "source": "greenhouse", "first_seen": "2026-09-04T16:53:43.868103+00:00"}
-{"job_id": "c03a775a447d80d1", "title": "Software Engineer - Auth0/AuthZ (Java)", "company": "New Relic", "source": "greenhouse", "first_seen": "2026-09-04T16:53:43.868103+00:00"}
-{"job_id": "f3eb767f1408ff9e", "title": "Lead Full Stack Software Engineer ", "company": "Two Six Technologies", "source": "greenhouse", "first_seen": "2026-09-04T16:53:43.868103+00:00"}
-{"job_id": "f1a6e5dbd3191844", "title": "DevSecOps Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-09-04T16:53:43.868103+00:00"}
-{"job_id": "3f62c0f3e2eae6f3", "title": "MECM Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-09-04T16:53:43.868103+00:00"}
-{"job_id": "948ffa7568251464", "title": "Software Engineering Technical Leader", "company": "Cisco", "source": "workday", "first_seen": "2026-09-04T16:53:43.868103+00:00"}
-{"job_id": "34f2233460505de8", "title": "Sr HW Design Engineer", "company": "F5", "source": "workday", "first_seen": "2026-09-04T16:53:43.868103+00:00"}
-{"job_id": "b7f82ec1aad0de85", "title": "Sr HW Design Engineer", "company": "F5", "source": "workday", "first_seen": "2026-09-04T16:53:43.868103+00:00"}
-{"job_id": "912f63e0dfc4e654", "title": "Software Engineering Technical Leader", "company": "Cisco", "source": "workday", "first_seen": "2026-09-04T16:53:43.868103+00:00"}
-{"job_id": "eae106c7ae1735d3", "title": "Sr. Regulatory Compliance Engineer", "company": "F5", "source": "workday", "first_seen": "2026-09-04T16:53:43.868103+00:00"}
-{"job_id": "e90fa53bb60ede60", "title": "Detection & Mitigation Engineer", "company": "Cloudflare", "source": "greenhouse", "first_seen": "2026-09-04T16:53:43.868103+00:00"}
-{"job_id": "9667a599ed989d9a", "title": "Senior Front End Software Engineer ", "company": "Two Six Technologies", "source": "greenhouse", "first_seen": "2026-09-04T16:53:43.868103+00:00"}
-{"job_id": "80e8e5edee3461de", "title": "Lead AV Engineer", "company": "Gusto, Inc.", "source": "greenhouse", "first_seen": "2026-09-05T16:07:16.854068+00:00"}
-{"job_id": "92f3037592aed46b", "title": "Guidance, Navigation & Control Engineer", "company": "Helsing", "source": "greenhouse", "first_seen": "2026-09-05T16:07:16.854068+00:00"}
-{"job_id": "3970fc1f5466fcba", "title": "Testing Engineer", "company": "Leidos", "source": "indeed", "first_seen": "2026-09-05T16:07:16.854068+00:00"}
-{"job_id": "a70bafdf8d0f3aea", "title": "Aeronautical Engineer – Subsystem Design Engineer", "company": "Northrop Grumman", "source": "workday", "first_seen": "2026-09-05T16:07:16.854068+00:00"}
-{"job_id": "755c70a60f94aa03", "title": "Embedded DevOps Engineer Level 4 (AHT)", "company": "Northrop Grumman", "source": "workday", "first_seen": "2026-09-05T16:07:16.854068+00:00"}
-{"job_id": "7558425a4e29530f", "title": "Platform Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-09-05T16:07:16.854068+00:00"}
 {"job_id": "ec882c7b49978c69", "title": "Senior Security Engineer, Detection and Response ", "company": "Hackerone", "source": "ashby", "first_seen": "2026-09-07T18:16:58.887192+00:00"}
 {"job_id": "61d1a63c2955a678", "title": "Customer Engineer, Turkish or Arabic Speaking", "company": "Cloudflare", "source": "greenhouse", "first_seen": "2026-09-07T18:16:58.887192+00:00"}
 {"job_id": "d39679c55731f4e8", "title": "Senior Backend Software Engineer (APIs)", "company": "Fastly", "source": "greenhouse", "first_seen": "2026-09-08T17:17:08.636801+00:00"}
@@ -677,3 +659,14 @@
 {"job_id": "f8b958f4cd1e868a", "title": "Integration Engineer", "company": "SAIC", "source": "indeed", "first_seen": "2026-12-03T15:55:09.473976+00:00"}
 {"job_id": "453b74fdbff56f3d", "title": "Software Security Engineer", "company": "Booz Allen Hamilton", "source": "indeed", "first_seen": "2026-12-03T15:55:09.473976+00:00"}
 {"job_id": "fba4d6e1a545c9da", "title": "Platform DevOps Engineer", "company": "Booz Allen Hamilton", "source": "indeed", "first_seen": "2026-12-03T15:55:09.473976+00:00"}
+{"job_id": "f91c54090d00a1bb", "title": "Senior Software Engineer - Notifications Experience Team ", "company": "PagerDuty", "source": "greenhouse", "first_seen": "2026-12-04T21:31:32.662982+00:00"}
+{"job_id": "2ad22139d3e9a2b9", "title": "Senior Software Engineer - Incident Communications & Status Page Team", "company": "PagerDuty", "source": "greenhouse", "first_seen": "2026-12-04T21:31:32.662982+00:00"}
+{"job_id": "3b44fa8fb4c7c900", "title": "Customer Success Engineer, Northeast", "company": "Cribl", "source": "greenhouse", "first_seen": "2026-12-04T21:31:32.662982+00:00"}
+{"job_id": "cf663b2c4cb04c8b", "title": "Software Security Engineer", "company": "Booz Allen Hamilton", "source": "indeed", "first_seen": "2026-12-04T21:31:32.662982+00:00"}
+{"job_id": "32ec1b8ca46e9f84", "title": "Network Engineer", "company": "SAIC", "source": "indeed", "first_seen": "2026-12-04T21:31:32.662982+00:00"}
+{"job_id": "5d0bef8e140f8df3", "title": "Software Engineer", "company": "Leidos", "source": "workday", "first_seen": "2026-12-04T21:31:32.662982+00:00"}
+{"job_id": "c5ea97453c078a58", "title": "Engineer III, Cloud - Authentication & Authorization (Hybrid)", "company": "CrowdStrike", "source": "workday", "first_seen": "2026-12-04T21:31:32.662982+00:00"}
+{"job_id": "2eb836290b7afac0", "title": "Sr. Software Engineer - Core Platform & Resiliency (Hybrid)", "company": "CrowdStrike", "source": "workday", "first_seen": "2026-12-04T21:31:32.662982+00:00"}
+{"job_id": "dd4b53d973c4ae7c", "title": "Sr. Engineer – Cloud, Core API (Hybrid)", "company": "CrowdStrike", "source": "workday", "first_seen": "2026-12-04T21:31:32.662982+00:00"}
+{"job_id": "3c1eb5af1a89a6e2", "title": "Component Engineering Technical Leader", "company": "Cisco", "source": "workday", "first_seen": "2026-12-04T21:31:32.662982+00:00"}
+{"job_id": "002e2d8b07e68059", "title": "Physical Design CAD / Methodology Engineer", "company": "Cisco", "source": "workday", "first_seen": "2026-12-04T21:31:32.662982+00:00"}
