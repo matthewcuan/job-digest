@@ -1,14 +1,3 @@
-{"job_id": "03261d34e1992d5f", "title": "Digital Signal Processing Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-09-10T17:02:04.611641+00:00"}
-{"job_id": "7ea96a816d9a7ee3", "title": "Expert DevOps Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-09-10T17:02:04.611641+00:00"}
-{"job_id": "abd0eea5ef68bd91", "title": "Guidance, Navigation, & Control Engineer ", "company": "Helsing", "source": "greenhouse", "first_seen": "2026-09-10T17:02:04.611641+00:00"}
-{"job_id": "744465b9043e2550", "title": "Network Engineer", "company": "Booz Allen Hamilton", "source": "indeed", "first_seen": "2026-09-10T17:02:04.611641+00:00"}
-{"job_id": "4f1fe0e48e433804", "title": "Cloud Engineer III (RAS)", "company": "SAIC", "source": "indeed", "first_seen": "2026-09-10T17:02:04.611641+00:00"}
-{"job_id": "363102d3f0be1bb9", "title": "Senior Platform Engineer (OpAI)", "company": "SAIC", "source": "indeed", "first_seen": "2026-09-10T17:02:04.611641+00:00"}
-{"job_id": "81d803881a6522a3", "title": "Engineer Aeronautical", "company": "Northrop Grumman", "source": "workday", "first_seen": "2026-09-10T17:02:04.611641+00:00"}
-{"job_id": "6c80bdc0fcd11d18", "title": "Senior Machine Learning Engineer, AISWP (Hybrid)", "company": "Cisco", "source": "workday", "first_seen": "2026-09-10T17:02:04.611641+00:00"}
-{"job_id": "0601bd3aae986fd4", "title": "Site Reliability Engineer I", "company": "F5", "source": "workday", "first_seen": "2026-09-10T17:02:04.611641+00:00"}
-{"job_id": "42ab8482dd7f91b8", "title": "Software Engineering Technical Leader", "company": "Cisco", "source": "workday", "first_seen": "2026-09-10T17:02:04.611641+00:00"}
-{"job_id": "4994f431fb518e02", "title": "Software Engineer Apprentice", "company": "F5", "source": "workday", "first_seen": "2026-09-10T17:02:04.611641+00:00"}
 {"job_id": "e133009ffeeb7db6", "title": "Backend Engineer, Control Plane", "company": "Tailscale", "source": "greenhouse", "first_seen": "2026-09-11T17:03:28.869475+00:00"}
 {"job_id": "7c0f13f72d549847", "title": "Software Engineer, Networking (Edge)", "company": "Tailscale", "source": "greenhouse", "first_seen": "2026-09-11T17:03:28.869475+00:00"}
 {"job_id": "50ac5cdd58ae82c7", "title": "DevSecOps Engineer (AI/ML)", "company": "CACI", "source": "workday", "first_seen": "2026-09-11T17:03:28.869475+00:00"}
@@ -664,3 +653,7 @@
 {"job_id": "bfb1d11555896702", "title": "Falcon Structures Project Engineer", "company": "MANTECH", "source": "indeed", "first_seen": "2026-12-09T00:09:14.489302+00:00"}
 {"job_id": "d514ff12a0bcd8c7", "title": "Software Engineer Intern", "company": "Proofpoint", "source": "workday", "first_seen": "2026-12-09T00:09:14.489302+00:00"}
 {"job_id": "cb9128ffae5a8d0f", "title": "AI Engineer Intern", "company": "Proofpoint", "source": "workday", "first_seen": "2026-12-09T00:09:14.489302+00:00"}
+{"job_id": "b399eb35da00af8c", "title": "Chief Engineer, Sensory & Perception (Advanced Programs)", "company": "Epirus", "source": "greenhouse", "first_seen": "2026-12-10T04:14:48.778731+00:00"}
+{"job_id": "7c959c5b3cdabf18", "title": "Quality and Supply Chain Engineer", "company": "Booz Allen Hamilton", "source": "indeed", "first_seen": "2026-12-10T04:14:48.778731+00:00"}
+{"job_id": "194d662b1ca8ab42", "title": "Product Growth Engineer", "company": "Tailscale", "source": "greenhouse", "first_seen": "2026-12-10T04:14:48.778731+00:00"}
+{"job_id": "d2e6be71931a3a1e", "title": "Wireless Software Engineer", "company": "Skydio", "source": "ashby", "first_seen": "2026-12-10T04:14:48.778731+00:00"}
