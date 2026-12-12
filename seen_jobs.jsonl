@@ -1,11 +1,3 @@
-{"job_id": "2c46cb6484316598", "title": "Backend Engineer, Security Platform", "company": "Vannevar", "source": "greenhouse", "first_seen": "2026-09-12T16:21:55.548106+00:00"}
-{"job_id": "a7a872b360b02264", "title": "Sr Software Engineer, Stream Integrations", "company": "Cribl", "source": "greenhouse", "first_seen": "2026-09-12T16:21:55.548106+00:00"}
-{"job_id": "5776b60603dda21f", "title": "Senior Analytics Engineer", "company": "Chainguard", "source": "greenhouse", "first_seen": "2026-09-12T16:21:55.548106+00:00"}
-{"job_id": "61f6af19c365ab8c", "title": "Senior Software Engineer - Mobile Platform", "company": "Skydio", "source": "ashby", "first_seen": "2026-09-12T16:21:55.548106+00:00"}
-{"job_id": "91488a7cff27b1d7", "title": "Project Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-09-12T16:21:55.548106+00:00"}
-{"job_id": "f791db00ec64f271", "title": "Lead Front End Engineer", "company": "Two Six Technologies", "source": "greenhouse", "first_seen": "2026-09-12T16:21:55.548106+00:00"}
-{"job_id": "13d5379ac11c2161", "title": "Radio Frequency Test Engineer, Mid", "company": "Booz Allen Hamilton", "source": "indeed", "first_seen": "2026-09-12T16:21:55.548106+00:00"}
-{"job_id": "d5eeac2b7f8f41a0", "title": "Senior Software Engineer, Control Plane (Go) - Hypershield", "company": "Cisco", "source": "workday", "first_seen": "2026-09-12T16:21:55.548106+00:00"}
 {"job_id": "20c38d4acc623d92", "title": "Senior Software Engineer", "company": "Cisco", "source": "workday", "first_seen": "2026-09-13T16:59:24.335416+00:00"}
 {"job_id": "b3b80284a33856da", "title": "Chief EO/IR Architect Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-09-14T18:40:56.710593+00:00"}
 {"job_id": "5185755f3d5fdae0", "title": "Cyber Reverse Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-09-14T18:40:56.710593+00:00"}
@@ -648,3 +640,8 @@
 {"job_id": "d6a112e966a011d7", "title": "Quality and Supply Chain Engineer", "company": "Booz Allen Hamilton", "source": "indeed", "first_seen": "2026-12-11T06:37:56.217255+00:00"}
 {"job_id": "ffbd316400f90d3e", "title": "Senior Software Engineer", "company": "SAIC", "source": "indeed", "first_seen": "2026-12-11T06:37:56.217255+00:00"}
 {"job_id": "0c053a497a84efe8", "title": "Application engineer", "company": "MongoDB", "source": "greenhouse", "first_seen": "2026-12-11T06:37:56.217255+00:00"}
+{"job_id": "4ba3775679e88531", "title": "Senior Detection and Deception Engineer, Applied AI, Intelligence", "company": "Censys", "source": "greenhouse", "first_seen": "2026-12-12T06:35:17.633616+00:00"}
+{"job_id": "5f1824c3aed5270c", "title": "Missile Tracking & Missile Warning Mission Engineer", "company": "Booz Allen Hamilton", "source": "indeed", "first_seen": "2026-12-12T06:35:17.633616+00:00"}
+{"job_id": "9db810fe03e843a9", "title": "Governance Engineer", "company": "Booz Allen Hamilton", "source": "indeed", "first_seen": "2026-12-12T06:35:17.633616+00:00"}
+{"job_id": "08a0ec7c8d1d416e", "title": "Mission Engineer", "company": "Booz Allen Hamilton", "source": "indeed", "first_seen": "2026-12-12T06:35:17.633616+00:00"}
+{"job_id": "d82e01c7807a1911", "title": "Senior Network Engineer", "company": "SAIC", "source": "indeed", "first_seen": "2026-12-12T06:35:17.633616+00:00"}
