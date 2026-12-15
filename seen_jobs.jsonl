@@ -1,17 +1,3 @@
-{"job_id": "245b0ba7cd4d95d5", "title": "Senior Software Engineer, Issue Detection", "company": "Sentry", "source": "ashby", "first_seen": "2026-09-15T17:41:56.161995+00:00"}
-{"job_id": "45b5d125001db7b2", "title": "Junior Software Engineer ", "company": "Helsing", "source": "greenhouse", "first_seen": "2026-09-15T17:41:56.161995+00:00"}
-{"job_id": "c72cbc7e209f279d", "title": "IT Infrastructure Engineer", "company": "Tanium", "source": "greenhouse", "first_seen": "2026-09-15T17:41:56.161995+00:00"}
-{"job_id": "bf97b87206577074", "title": "Android Engineer, Social", "company": "Robinhood", "source": "greenhouse", "first_seen": "2026-09-15T17:41:56.161995+00:00"}
-{"job_id": "78162f37f4baa41f", "title": "Embedded Software Engineering Intern", "company": "Gecko Robotics", "source": "ashby", "first_seen": "2026-09-15T17:41:56.161995+00:00"}
-{"job_id": "56f85cd625a0d6e6", "title": "Test & Reliability Engineering Intern", "company": "Gecko Robotics", "source": "ashby", "first_seen": "2026-09-15T17:41:56.161995+00:00"}
-{"job_id": "327e79e25abdfa9e", "title": "Senior UI Application Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-09-15T17:41:56.161995+00:00"}
-{"job_id": "96d0c5de16b7296b", "title": "Leader, Software Engineering", "company": "Cisco", "source": "workday", "first_seen": "2026-09-15T17:41:56.161995+00:00"}
-{"job_id": "61d0547b3de0ffdb", "title": "Senior AI Engineer – Enterprise Applications", "company": "F5", "source": "workday", "first_seen": "2026-09-15T17:41:56.161995+00:00"}
-{"job_id": "df15e73a046a9212", "title": "Engineer Electromechanical Level 3/4", "company": "Northrop Grumman", "source": "workday", "first_seen": "2026-09-15T17:41:56.161995+00:00"}
-{"job_id": "3f4647177d0f708b", "title": "Test Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-09-15T17:41:56.161995+00:00"}
-{"job_id": "8b130c0cba735283", "title": "2027 Spring Co-op Cyber Software Engineer Intern - Cincinnati OH", "company": "Northrop Grumman", "source": "workday", "first_seen": "2026-09-15T17:41:56.161995+00:00"}
-{"job_id": "2e79e4358cc81603", "title": "Associate AI Software Engineer/ AI Software Engineer (AHT)", "company": "Northrop Grumman", "source": "workday", "first_seen": "2026-09-15T17:41:56.161995+00:00"}
-{"job_id": "33d02cae0c905443", "title": "Sr. Engineer - EPP, Windows Sensor (Hybrid)", "company": "CrowdStrike", "source": "workday", "first_seen": "2026-09-15T17:41:56.161995+00:00"}
 {"job_id": "d348e00950f609e5", "title": "Full Stack Software Engineering Intern", "company": "Gecko Robotics", "source": "ashby", "first_seen": "2026-09-16T17:39:28.265170+00:00"}
 {"job_id": "18ded0de61af3acc", "title": "AI/Machine Learning Engineering Intern", "company": "Gecko Robotics", "source": "ashby", "first_seen": "2026-09-16T17:39:28.265170+00:00"}
 {"job_id": "add00cf8209a7523", "title": "Site Reliability Engineer", "company": "Vannevar", "source": "greenhouse", "first_seen": "2026-09-16T17:39:28.265170+00:00"}
@@ -644,3 +630,13 @@
 {"job_id": "3e536ceb6d09c685", "title": "Machine Learning Engineer L2", "company": "Twilio", "source": "greenhouse", "first_seen": "2026-12-13T05:15:25.673216+00:00"}
 {"job_id": "d66e0ce5d6bd8b30", "title": "Missile Tracking & Missile Warning Mission Engineer", "company": "Booz Allen Hamilton", "source": "indeed", "first_seen": "2026-12-13T05:15:25.673216+00:00"}
 {"job_id": "42c9bd1941427072", "title": "Transmission Line Engineer", "company": "Leidos", "source": "indeed", "first_seen": "2026-12-14T04:25:57.596731+00:00"}
+{"job_id": "794dfc8907d34348", "title": "Demo Engineer", "company": "LaunchDarkly", "source": "greenhouse", "first_seen": "2026-12-15T10:51:59.870800+00:00"}
+{"job_id": "3448a6aa1e13f21f", "title": "Android Engineer II, Social", "company": "Robinhood", "source": "greenhouse", "first_seen": "2026-12-15T10:51:59.870800+00:00"}
+{"job_id": "8fe367c963e038cc", "title": "AI Engineer – Forward Deployed Engineering (AI FDE)", "company": "Databricks", "source": "greenhouse", "first_seen": "2026-12-15T10:51:59.870800+00:00"}
+{"job_id": "639b7b5368baa19f", "title": "Senior Security Engineer, Incident Response", "company": "Hackerone", "source": "ashby", "first_seen": "2026-12-15T10:51:59.870800+00:00"}
+{"job_id": "bea6ef348b2b1bdf", "title": "Android Engineer II, Money Experience", "company": "Robinhood", "source": "greenhouse", "first_seen": "2026-12-15T10:51:59.870800+00:00"}
+{"job_id": "494081ce1a4a8593", "title": "Enterprise Network Engineer", "company": "Booz Allen Hamilton", "source": "indeed", "first_seen": "2026-12-15T10:51:59.870800+00:00"}
+{"job_id": "d7222bec961a0d21", "title": "Senior Network Engineer", "company": "SAIC", "source": "indeed", "first_seen": "2026-12-15T10:51:59.870800+00:00"}
+{"job_id": "205eb22f5a062261", "title": "Android Engineer II, Government Products", "company": "Robinhood", "source": "greenhouse", "first_seen": "2026-12-15T10:51:59.870800+00:00"}
+{"job_id": "cd9c0c8ff2843eab", "title": "Android Engineer, Crypto Core Trading", "company": "Robinhood", "source": "greenhouse", "first_seen": "2026-12-15T10:51:59.870800+00:00"}
+{"job_id": "d09ac8e0e03edac3", "title": "API Engineer ", "company": "Supabase", "source": "ashby", "first_seen": "2026-12-15T10:51:59.870800+00:00"}
