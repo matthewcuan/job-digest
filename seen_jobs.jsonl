@@ -1,11 +1,3 @@
-{"job_id": "d348e00950f609e5", "title": "Full Stack Software Engineering Intern", "company": "Gecko Robotics", "source": "ashby", "first_seen": "2026-09-16T17:39:28.265170+00:00"}
-{"job_id": "18ded0de61af3acc", "title": "AI/Machine Learning Engineering Intern", "company": "Gecko Robotics", "source": "ashby", "first_seen": "2026-09-16T17:39:28.265170+00:00"}
-{"job_id": "add00cf8209a7523", "title": "Site Reliability Engineer", "company": "Vannevar", "source": "greenhouse", "first_seen": "2026-09-16T17:39:28.265170+00:00"}
-{"job_id": "649362d91d623862", "title": "Senior Network Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-09-16T17:39:28.265170+00:00"}
-{"job_id": "b654e4ed7d3788aa", "title": "Senior Software Engineer", "company": "Tanium", "source": "greenhouse", "first_seen": "2026-09-16T17:39:28.265170+00:00"}
-{"job_id": "05ea6ae9c48e3224", "title": "Sr. Engineering Technician", "company": "CACI", "source": "workday", "first_seen": "2026-09-16T17:39:28.265170+00:00"}
-{"job_id": "278f8e31a4fd5805", "title": "Software Integration & Test Engineer - Level 2/3 (AHT)", "company": "Northrop Grumman", "source": "workday", "first_seen": "2026-09-16T17:39:28.265170+00:00"}
-{"job_id": "18238cb3e766133b", "title": "Machine Learning Engineer L2", "company": "Twilio", "source": "greenhouse", "first_seen": "2026-09-16T17:39:28.265170+00:00"}
 {"job_id": "4e44d73b67c9d179", "title": "EDR Engineer / Senior EDR Engineer", "company": "Recorded Future", "source": "greenhouse", "first_seen": "2026-09-17T17:39:37.097060+00:00"}
 {"job_id": "80b86263838794bb", "title": "Software Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-09-17T17:39:37.097060+00:00"}
 {"job_id": "bddba3cfe7ea5182", "title": "Cybersecurity Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-09-17T17:39:37.097060+00:00"}
@@ -640,3 +632,6 @@
 {"job_id": "205eb22f5a062261", "title": "Android Engineer II, Government Products", "company": "Robinhood", "source": "greenhouse", "first_seen": "2026-12-15T10:51:59.870800+00:00"}
 {"job_id": "cd9c0c8ff2843eab", "title": "Android Engineer, Crypto Core Trading", "company": "Robinhood", "source": "greenhouse", "first_seen": "2026-12-15T10:51:59.870800+00:00"}
 {"job_id": "d09ac8e0e03edac3", "title": "API Engineer ", "company": "Supabase", "source": "ashby", "first_seen": "2026-12-15T10:51:59.870800+00:00"}
+{"job_id": "b8c3dfc7d9872d91", "title": "Propulsion Project Engineer", "company": "MANTECH", "source": "indeed", "first_seen": "2026-12-16T06:38:22.553712+00:00"}
+{"job_id": "e10dcce9eb0fbbea", "title": "AV & Event Engineer", "company": "Twilio", "source": "greenhouse", "first_seen": "2026-12-16T06:38:22.553712+00:00"}
+{"job_id": "34d77eea4ecbb0c4", "title": "DevSecOps Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-12-16T06:38:22.553712+00:00"}
