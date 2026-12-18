@@ -1,7 +1,3 @@
-{"job_id": "f6858cafa2c1c7e8", "title": "Video Streaming Engineer (Wowza, AWS Elemental)", "company": "CACI", "source": "workday", "first_seen": "2026-09-19T16:32:30.935126+00:00"}
-{"job_id": "915ff13a0e2f3997", "title": "Tool Design Engineer - Level 2 or Level 3", "company": "Northrop Grumman", "source": "workday", "first_seen": "2026-09-19T16:32:30.935126+00:00"}
-{"job_id": "4677f35ad148cf01", "title": "Network Engineer", "company": "Hermeus", "source": "lever", "first_seen": "2026-09-19T16:32:30.935126+00:00"}
-{"job_id": "3b4246fd07bae705", "title": "Software Development Engineer I (Former Summer 2026 Interns)", "company": "F5", "source": "workday", "first_seen": "2026-09-19T16:32:30.935126+00:00"}
 {"job_id": "15ed98f2559c0ad3", "title": "Solution Engineer", "company": "Snowflake", "source": "ashby", "first_seen": "2026-09-21T18:45:44.642205+00:00"}
 {"job_id": "911a11d0778a4f11", "title": "Senior Data Engineer - Army Vantage/Palantir Foundry", "company": "CACI", "source": "workday", "first_seen": "2026-09-21T18:45:44.642205+00:00"}
 {"job_id": "aced31753310e0bd", "title": "Test Automation Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-09-21T18:45:44.642205+00:00"}
@@ -629,3 +625,7 @@
 {"job_id": "2b4f72cebeeac9c0", "title": "Software Engineer - Infrastructure", "company": "Northrop Grumman", "source": "workday", "first_seen": "2026-12-17T18:30:09.259818+00:00"}
 {"job_id": "e0d411f3ef38303a", "title": "Sr. Security Engineer, Red Team", "company": "SailPoint", "source": "workday", "first_seen": "2026-12-17T18:30:09.259818+00:00"}
 {"job_id": "6e47f084c103e9c3", "title": "Data Platform Engineer", "company": "SailPoint", "source": "workday", "first_seen": "2026-12-17T18:30:09.259818+00:00"}
+{"job_id": "cf2704c53a636c4f", "title": "Client Platform Engineer", "company": "Gusto, Inc.", "source": "greenhouse", "first_seen": "2026-12-18T18:11:06.835229+00:00"}
+{"job_id": "3b506a5b33987edd", "title": "Senior Security Engineer - Incident Response", "company": "Fastly", "source": "greenhouse", "first_seen": "2026-12-18T18:11:06.835229+00:00"}
+{"job_id": "20d26ef8b6a12f96", "title": "Senor ASIC RTL Design Engineer", "company": "Cisco", "source": "workday", "first_seen": "2026-12-18T18:11:06.835229+00:00"}
+{"job_id": "581bf239d1121cb2", "title": "Logistics Processing Engineer", "company": "Booz Allen Hamilton", "source": "indeed", "first_seen": "2026-12-18T18:11:06.835229+00:00"}
