@@ -1,13 +1,3 @@
-{"job_id": "33a7d612f20691ae", "title": "Senior Platform Engineer", "company": "Two Six Technologies", "source": "greenhouse", "first_seen": "2026-09-25T17:59:30.945309+00:00"}
-{"job_id": "9e9332e7170e7387", "title": "Senior Security Engineer, Identity and Access Management", "company": "Hackerone", "source": "ashby", "first_seen": "2026-09-25T17:59:30.945309+00:00"}
-{"job_id": "4940c1a3681b3be9", "title": "Senior Full-Stack Engineer - Product (TS/SCI Required)", "company": "Vannevar", "source": "greenhouse", "first_seen": "2026-09-25T17:59:30.945309+00:00"}
-{"job_id": "f7bc609bdb9ea87f", "title": "Sr Wireless Network Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-09-25T17:59:30.945309+00:00"}
-{"job_id": "2e6eac6e5f717e42", "title": "Database Engineer 3", "company": "CACI", "source": "workday", "first_seen": "2026-09-25T17:59:30.945309+00:00"}
-{"job_id": "76ac82af81720990", "title": "Software Engineer - Java Platform", "company": "Snowflake", "source": "ashby", "first_seen": "2026-09-25T17:59:30.945309+00:00"}
-{"job_id": "c66c289992013b39", "title": "2026 Associate Electronics Engineer - Baltimore MD", "company": "Northrop Grumman", "source": "workday", "first_seen": "2026-09-25T17:59:30.945309+00:00"}
-{"job_id": "e9568ee03732aa96", "title": "Tool Design Engineer - Level 3 or Level 4", "company": "Northrop Grumman", "source": "workday", "first_seen": "2026-09-25T17:59:30.945309+00:00"}
-{"job_id": "51c6450354e3be88", "title": "2027 Associate Propulsion Engineer - Palm Beach Gardens FL", "company": "Northrop Grumman", "source": "workday", "first_seen": "2026-09-25T17:59:30.945309+00:00"}
-{"job_id": "9dda7e130c7c7938", "title": "Software Engineer", "company": "Proofpoint", "source": "workday", "first_seen": "2026-09-25T17:59:30.945309+00:00"}
 {"job_id": "e75b1665c52e2bc6", "title": "Senior Detection & Response Engineer", "company": "Expel", "source": "greenhouse", "first_seen": "2026-09-26T17:14:29.099377+00:00"}
 {"job_id": "da585afcd00dac59", "title": "Senior Engineer - Production Cloud and Container Services", "company": "Fastly", "source": "greenhouse", "first_seen": "2026-09-26T17:14:29.099377+00:00"}
 {"job_id": "43d40876315bd8db", "title": "Test Engineer TS SCI", "company": "Northrop Grumman", "source": "workday", "first_seen": "2026-09-26T17:14:29.099377+00:00"}
@@ -617,3 +607,6 @@
 {"job_id": "9b5c4eb6ecb8da65", "title": "Photonic Packaging Engineer", "company": "Cisco", "source": "workday", "first_seen": "2026-12-23T19:38:43.678401+00:00"}
 {"job_id": "9dcfa98855eb0b9c", "title": "Engineer III, Cloud - Authentication & Authorization (Hybrid)", "company": "CrowdStrike", "source": "workday", "first_seen": "2026-12-23T19:38:43.678401+00:00"}
 {"job_id": "1a395cb86457a8bc", "title": "Sr. Software Engineer, Cloud - E2E Test", "company": "CrowdStrike", "source": "workday", "first_seen": "2026-12-23T19:38:43.678401+00:00"}
+{"job_id": "6ead0ffa4db60444", "title": "Engineering & Product Enablement Partner", "company": "GitLab", "source": "greenhouse", "first_seen": "2026-12-24T19:33:30.375076+00:00"}
+{"job_id": "16acab18bad941ca", "title": "Associate Technical Services Engineer", "company": "MongoDB", "source": "greenhouse", "first_seen": "2026-12-24T19:33:30.375076+00:00"}
+{"job_id": "17f492257667d6be", "title": "Network Engineer", "company": "Booz Allen Hamilton", "source": "indeed", "first_seen": "2026-12-24T19:33:30.375076+00:00"}
