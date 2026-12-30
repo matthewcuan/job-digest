@@ -1,12 +1,3 @@
-{"job_id": "ed3cf69d255d414e", "title": "Digital Customer Engineer", "company": "Cloudflare", "source": "greenhouse", "first_seen": "2026-10-01T18:55:41.067307+00:00"}
-{"job_id": "190a264eb7cf204d", "title": "PCB Design Engineer - High-speed", "company": "Cisco", "source": "workday", "first_seen": "2026-10-01T18:55:41.067307+00:00"}
-{"job_id": "2b88650a4f89192f", "title": "Site Reliability Engineer I I", "company": "F5", "source": "workday", "first_seen": "2026-10-01T18:55:41.067307+00:00"}
-{"job_id": "33684bb1710d32eb", "title": "Cloud Infrastructure Engineer / OCI Engineer", "company": "Leidos", "source": "workday", "first_seen": "2026-10-01T18:55:41.067307+00:00"}
-{"job_id": "5140ea99b5338777", "title": "Cybersecurity Engineer - Network Security Tools", "company": "CACI", "source": "workday", "first_seen": "2026-10-01T18:55:41.067307+00:00"}
-{"job_id": "69b9d22a5460426f", "title": "Flight Dynamics Modelling Engineer", "company": "Helsing", "source": "greenhouse", "first_seen": "2026-10-01T18:55:41.067307+00:00"}
-{"job_id": "402feee8af7e6f5d", "title": "Guidance Navigation Control (GNC) Engineering Analyst – Level 5", "company": "Northrop Grumman", "source": "workday", "first_seen": "2026-10-01T18:55:41.067307+00:00"}
-{"job_id": "192219dc5a621b17", "title": "2027 Software Engineering Intern - Colorado Springs CO", "company": "Northrop Grumman", "source": "workday", "first_seen": "2026-10-01T18:55:41.067307+00:00"}
-{"job_id": "6f19994ef003ae1d", "title": "AI/ML Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-10-01T18:55:41.067307+00:00"}
 {"job_id": "7a9e1d41b333aed3", "title": "DevSecOps Lead Engineer", "company": "CACI", "source": "workday", "first_seen": "2026-10-02T18:29:00.027040+00:00"}
 {"job_id": "38627a450ef7c929", "title": "Senior Analytics Engineer", "company": "Vanta", "source": "ashby", "first_seen": "2026-10-02T18:29:00.027040+00:00"}
 {"job_id": "bd30b8e2d7150645", "title": "CX Machine Learning Engineer", "company": "Cisco", "source": "workday", "first_seen": "2026-10-02T18:29:00.027040+00:00"}
@@ -580,3 +571,5 @@
 {"job_id": "f7f6bf447d4c1d64", "title": "Mission Engineer - MBSE", "company": "SAIC", "source": "indeed", "first_seen": "2026-12-28T23:26:01.538667+00:00"}
 {"job_id": "9e84153d53931fe7", "title": "2027 Associate Engineer Aeronautical / Engineer Aeronautical", "company": "Northrop Grumman", "source": "workday", "first_seen": "2026-12-29T20:50:56.677442+00:00"}
 {"job_id": "9554afd826283531", "title": "ASIC Digital Design Engineer", "company": "Cisco", "source": "workday", "first_seen": "2026-12-29T20:50:56.677442+00:00"}
+{"job_id": "15ee2e3dfd61f2e8", "title": "Backend Software Engineer, Credit Cards & Banking", "company": "Robinhood", "source": "greenhouse", "first_seen": "2026-12-30T23:40:59.870202+00:00"}
+{"job_id": "37a8d5f534794703", "title": "Security Engineer", "company": "Two Six Technologies", "source": "greenhouse", "first_seen": "2026-12-30T23:40:59.870202+00:00"}
